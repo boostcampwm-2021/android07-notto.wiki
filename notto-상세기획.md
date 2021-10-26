@@ -1,4 +1,4 @@
-# Android 07 - W1D2
+> 2021.10.26 updated
 
 ## ❌ Not To Do 
 키워드: not-to-do(not today), today, week, month, complete, achievement, 작심삼일을 3일에 한번씩, 달성, 성취, 부정(no, not, never, 작심삼일, 미루기)
