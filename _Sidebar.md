@@ -1,5 +1,5 @@
 <h3>✨notto 기획
   <ul>
-    <li><a href="">상세 기획</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%ED%9A%8D">상세 기획</a></li>
   </ul>
 </h3>
