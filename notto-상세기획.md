@@ -155,5 +155,3 @@ label db 설계
 ### week6
 - 버그 수정
 - 최종 데모 배포
-
-![](https://i.imgur.com/86ihA4c.png)
