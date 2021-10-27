@@ -7,32 +7,6 @@
 # 디자인툴
 - figma
 - photoshop
-- ~~after effects~~
-
-# Task 분리
-내일하기 or 있다가 저녁먹고 오기..??
-
-# 일정
-수 : task 분리 및 멘토님 8시반 미팅
-목 : 디자인 목업 및 발표 준비
-
-
-# notto 주요 기능 분리
-### 📌📌 Not Todo 작성‼ 
-
-### 📌📌 카테고리 추가 기능
-
-### 📌📌 연속 목표 달성 통계 - 기술적인 도전거리
-
-### 📌 푸쉬 알림 - 기술적인 도전거리
-
-### 위젯 - 기술적인 도전거리
-https://jinsangjin.tistory.com/8
-https://developer.android.com/guide/topics/appwidgets?hl=ko
-
-### 공유
-
-
 
 # 화면 분리
 [와이어프레임 Figma](https://www.figma.com/file/RPej6u6HL6lDEJPL7TKgpR/notto?node-id=0%3A1)
