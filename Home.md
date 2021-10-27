@@ -6,6 +6,7 @@
 <h3>✨Team GoJol
   <ul>
     <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/%E2%9C%A8Team-GoJol-Ground-Rule">Ground Rule</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/Coding-Convention">Coding Convention</a></li>
   </ul>
 </h3>
 
