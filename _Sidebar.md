@@ -17,6 +17,6 @@
 
 <h3>✨회의록
   <ul>
-    <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/211026-%ED%9A%8C%EC%9D%98%EB%A1%9D">211027 회의</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/211026-%ED%9A%8C%EC%9D%98%EB%A1%9D">211026 회의</a></li>
   </ul>
 </h3>
