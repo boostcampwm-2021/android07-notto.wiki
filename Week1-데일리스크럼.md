@@ -27,3 +27,9 @@
 <p>- 주요 기능 -> Milestone, 세부 Task -> Issue</p>
 <h4>3. Project 주차별 분리</h4>
 </details>
+
+<details>
+<summary>day4</summary>
+
+<h4>멘토님 피드백을 바탕으로 기획 수정</h4>
+</details>
