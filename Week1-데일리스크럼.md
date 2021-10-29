@@ -33,3 +33,9 @@
 
 <h4>멘토님 피드백을 바탕으로 기획 수정</h4>
 </details>
+
+<details>
+<summary>day5</summary>
+
+<h4>README 작성</h4>
+</details>
