@@ -38,4 +38,5 @@
 <summary>day5</summary>
 
 <h4>README 작성</h4>
+<p>전반적인 notto 소개 작성 및 기획 발표 준비</p>
 </details>
