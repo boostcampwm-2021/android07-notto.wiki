@@ -14,7 +14,7 @@
 
 <h3>✨데일리스크럼 & 회고
   <ul>
-    <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/Week1-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">WEEK1</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/Week1-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0">WEEK1</a></li>
   </ul>
 </h3>
 
