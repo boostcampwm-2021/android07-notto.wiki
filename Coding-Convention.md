@@ -5,3 +5,6 @@
 > what_where_description
 
 ex) ic_bottom_option : bottom에서 사용하는 option 아이콘
+
+### Variable Convention
+- Boolean: is, has 등의 prefix 적절히 사용한다.
