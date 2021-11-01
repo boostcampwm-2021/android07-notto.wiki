@@ -2,7 +2,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EA%B8%B0%EC%88%A0">개발 환경 및 기술</a></li>
     <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%EB%B6%80-%EC%9D%BC%EC%A0%95">프로젝트 세부 일정</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/%ED%99%94%EB%A9%B4%EB%B3%84-%EC%83%81%EC%84%B8-%EA%B8%B0%ED%9A%8D-v1">화면별 상세 기획</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/%ED%99%94%EB%A9%B4%EB%B3%84-%EC%83%81%EC%84%B8-%EA%B8%B0%ED%9A%8D-v2">화면별 상세 기획</a></li>
   </ul>
 </h3>
 <h3>✨Team GoJol
