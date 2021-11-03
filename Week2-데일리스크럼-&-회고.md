@@ -19,6 +19,9 @@
 <details>
 <summary>day3</summary>
 
+<p>- 멘토님의 피드백에 따라 그라운드룰 일부 수정(기존 마지막 리뷰어가 merge하는 방식에서 PR 작성자가 merge하는 방식으로 변경)</p>
+<p>- 금일 작업 단위 설정</p>
+
 </details>
 
 <details>
