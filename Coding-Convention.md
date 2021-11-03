@@ -1,5 +1,5 @@
 ## Convention
-[convention 참고](https://github.com/PRNDcompany/android-style-guide/blob/master/Resource.md)
+[convention 참고](https://github.com/PRNDcompany/android-style-guide/blob/master/Resource.md)   
 [Kotlin convention](https://kotlinlang.org/docs/coding-conventions.html)
 
 ### Drawable Convention
