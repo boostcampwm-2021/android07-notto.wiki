@@ -27,6 +27,18 @@
 <details>
 <summary>day4</summary>
 
+- 도연 : 라벨 필터링 구현, 더미데이터와 새로운 타입을 사용해서 pr을 어떻게 날려야할지 고민중
+
+- 민정 & 혜성 : repository 구현, hilt 적용, 테스트를 어떻게 해야할지 고민중
+
+- 기열 : CI 문제 해결, 스와이프 구현(동작이 어색함), 자잘한 버그 수정할 예정, bindingAdapter 적용중
+
+Todo
+
+- 디자인 수정 : floating 버튼 추가, Todo 간격 수정
+    
+- 도연 : 캘린더
+
 </details>
 
 <details>
