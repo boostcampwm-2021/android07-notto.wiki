@@ -1,8 +1,12 @@
 # 🌈Demo week2
 
 # 🖥2주차 발표 영상
-
-https://user-images.githubusercontent.com/39328846/140318669-22abd752-18d1-4f5b-b46b-0e1283e02af8.mp4
+    <iframe width="560" height="315"
+src="https://www.youtube.com/embed/MUQfKFzIOeU" 
+frameborder="0" 
+allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
+allowfullscreen></iframe>
+<iframe src="https://user-images.githubusercontent.com/39328846/140318669-22abd752-18d1-4f5b-b46b-0e1283e02af8.mp4"></iframe>
 
 # 🤼‍♀️프로젝트 협업 방식
 > 😄한 화면단위로 data와 레이아웃을 분리해 작업했고, 무수한 conflict와 함께 일주일을 보내면서 협업방식을 개선해나갔습니다😄
