@@ -41,11 +41,6 @@ Todo
 
 </details>
 
-<details>
-<summary>day5</summary>
-
-</details>
-
 # 📚팀 회고
 - 기열: 수요일에 빡세게 하고 목요일에 좀 쉬자..!!
 - 도연: Commit과 PR 단위 분리 잘하자!! 우리만의 기술공유 타임을 가져야 하는지 고민(만) 해봐야지..
