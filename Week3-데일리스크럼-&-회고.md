@@ -26,9 +26,9 @@
 </p>
 <p>
 - 커스텀 캘린더 레이아웃 문제 논의<br>
-└ 상단 요일 TextView와 RecyclerView GridLayoutManager의 아이템 간격 맞추기
-└ 요일 TextView 너비를 0dp로 설정하면 간격은 맞춰지지만 좌우에 여백이 생김
-└ 일단 레이아웃은 기존 상태로 두고 기능 구현부터 하기로 결정
+└ 상단 요일 TextView와 RecyclerView GridLayoutManager의 아이템 간격 맞추기<br>
+└ 요일 TextView 너비를 0dp로 설정하면 간격은 맞춰지지만 좌우에 여백이 생김<br>
+└ 일단 레이아웃은 기존 상태로 두고 기능 구현부터 하기로 결정<br>
 <p>
 </details>
 
