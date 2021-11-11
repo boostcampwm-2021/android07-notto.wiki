@@ -163,4 +163,11 @@ class ItemTouchCallback(private val moveItemCallback: (Int, Int) -> Unit) :
 - 통일성을 위해 추후 DialogFragment 방식으로 수정할 계획
 
 
-2. Dialog Fragment 방식
+2. DialogFragment 방식
+- DialogFragment() 클래스 상속
+- 기존의 Fragment 기능을 사용하면서 Dialog 형태로 보여줄 수 있음
+    - onCreateView, onViewCreated 등의 프레그먼트 기본 메서드로 생성 가능
+    - CreateDialog로 다이얼로그 생성
+    - show(supportFragmentManager, tag)로 다이얼로그와  유사하게 show 가능
+    - 기본적으로 Fragment와 같기 때문에 ViewModel을 이용한 상태 저장이 가능
+    - 현재 EditLabelDialog, DeleteLabelDialog가 사용 중
