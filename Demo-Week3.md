@@ -4,6 +4,10 @@
 
 [시연영상](https://user-images.githubusercontent.com/39328846/141332117-8fb28bb4-e8cc-41eb-b4c6-fb0ade465977.mp4)
 
+# ⭐이번주 TMI
+어 마 무 시 한 커 밋 수
+<img src="https://user-images.githubusercontent.com/64943924/141334664-06affaf2-d639-44d5-a8f5-e3497957571b.png"/>
+
 # 🤼‍♀️ 이번주 구현 내용 Preview
 ## 1. DB 구조 변경
 하나의 Todo에 날짜별 달성여부를 체크하고 추출한 키워드를 담아야하기 때문에 Entity를 수정하였습니다.
