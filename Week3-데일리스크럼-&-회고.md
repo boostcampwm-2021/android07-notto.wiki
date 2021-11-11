@@ -34,7 +34,16 @@
 
 <details>
 <summary>day4</summary>
-
+<p>
+- 각자 진행 상황 보고<br>
+└ 민정: TODO 편집 기능 구현<br>
+└ 도연: DB TODO 관련 스킴 갈아엎기, erd 작성 및 DataSource, Repository 전반적으로 수정<br>
+└ 기열: 어제 특강 있는 줄도 모르고 개발에 열중... 버그 수정<br>
+└ 혜성: 라벨 삭제 다이얼로그 구현, 아이템 드래그 및 순서 변경 기능 구현
+</p>
+<p>
+- 라벨 간격 버그 발견<br>
+</p>
 </details>
 
 # 📚팀 회고
