@@ -28,7 +28,7 @@ Label 리스트의 오른쪽 `⁝`  버튼을 눌러 추가/수정/삭제가 가
 
 # 📚 기술적인 구현 내용
 ## Room 1:N, N:N 구현
-1. DailyTodo : Todo = 1 : N
+1. Todo : DailyTodo= 1 : N
 ```kotlin
 @Entity
 data class Todo(
