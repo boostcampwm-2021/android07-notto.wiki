@@ -8,11 +8,11 @@
 # ✏데일리 스크럼
 <details>
 <summary>day2</summary>
-- 진행 상황 보고  
-└ 커스텀 캘린더 버그 해결 중  
-└ Firebase Realtime Database 구축  
-└ 옵션 화면 구현  
-└ Todo 별 알림 기능 구현, 커스텀 알림 디자인 고민  
+- 진행 상황 보고<br>
+└ 커스텀 캘린더 버그 해결 중<br>
+└ Firebase Realtime Database 구축<br>
+└ 옵션 화면 구현<br>
+└ Todo 별 알림 기능 구현, 커스텀 알림 디자인 고민<br>
 </details>
 
 <details>
