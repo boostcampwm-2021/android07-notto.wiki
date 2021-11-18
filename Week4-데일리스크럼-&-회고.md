@@ -26,6 +26,7 @@
 
 <details>
 <summary>day4</summary>
+
 - 진행 상황 보고<br>
 └ 커스텀 캘린더 깜빡이는 버그<br>
 └ 투두 추가/수정 시 키워드 등록<br>
