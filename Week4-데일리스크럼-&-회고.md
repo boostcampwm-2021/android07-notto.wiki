@@ -8,6 +8,7 @@
 # ✏데일리 스크럼
 <details>
 <summary>day2</summary>
+
 - 진행 상황 보고<br>
 └ 커스텀 캘린더 버그 해결 중<br>
 └ Firebase Realtime Database 구축<br>
@@ -17,6 +18,7 @@
 
 <details>
 <summary>day3</summary>
+
 - 진행 상황 보고<br>
 └ 커스텀 캘린더 주간 반복 버그<br>
 └ Github Secrets 사용 시 CI 실패하는 문제<br>
