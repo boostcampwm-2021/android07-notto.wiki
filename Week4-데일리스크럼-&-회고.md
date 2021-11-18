@@ -26,6 +26,13 @@
 
 <details>
 <summary>day4</summary>
+- 진행 상황 보고<br>
+└ 커스텀 캘린더 깜빡이는 버그<br>
+└ 투두 추가/수정 시 키워드 등록<br>
+└ OptionViewModel 리팩토링<br>
+└ 커스텀 알림 구현<br>
+
+- 업스트림 develop 브랜치에 병합(리뷰) 후 develop 브랜치에서 demo 브랜치로 병합(CI)
 </details>
 
 # 📚팀 회고
