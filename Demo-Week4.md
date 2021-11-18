@@ -49,7 +49,7 @@ OssLicensesMenuActivity.setActivityTitle(getString(R.string.option_license_title
 
 |옵션 화면|오픈소스 라이선스 목록|
 |--|--|
-|![](https://i.imgur.com/Rqt1cLo.png)|![](https://i.imgur.com/BbjrgLs.png)|
+|<img src="https://i.imgur.com/Rqt1cLo.png" width=300>|<img src="https://i.imgur.com/BbjrgLs.png" width=300>|
 
 
 ## Firebase Realtime Database
