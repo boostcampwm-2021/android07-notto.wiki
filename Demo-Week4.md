@@ -47,9 +47,9 @@ OssLicensesMenuActivity.setActivityTitle(getString(R.string.option_license_title
 ```   
 <br/>
 
-|옵션 화면|오픈소스 라이선스 목록|라이브러리|
-|--|--|--|
-|![](https://i.imgur.com/Rqt1cLo.png)|![](https://i.imgur.com/BbjrgLs.png)|![](https://i.imgur.com/37Wm4Fm.png)|
+|옵션 화면|오픈소스 라이선스 목록|
+|--|--|
+|![](https://i.imgur.com/Rqt1cLo.png)|![](https://i.imgur.com/BbjrgLs.png)|
 
 
 ## Firebase Realtime Database
