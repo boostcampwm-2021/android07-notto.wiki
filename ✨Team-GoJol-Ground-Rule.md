@@ -4,6 +4,8 @@
 
 > 2021.11.03 updated
 
+> 2021.11.18 updated
+
 ## 📜코어 타임 규칙
 - 회의
     - 큰 회의
@@ -25,8 +27,8 @@
 - `main` : 주차별 demo release version을 merge
 - `demo`
     - 각 주차별 demo 브랜치 생성 (ex. demo_w1)
-    - 각자 맡은 기능은 demo 브랜치로 PR 보내기
-
+    - ~각자 맡은 기능은 demo 브랜치로 PR 보내기~
+    - develop 브랜치를 생성하여 PR을 보내고, develop 브랜치에서 demo 브랜치로 PR을 올려 CI 체크
 
 #### Fork repository
 - 기능: `feature`
@@ -43,7 +45,7 @@
 - 주차별 demo 브랜치로 PR 보내기
 - 반드시 feature 브랜치에서 pr을 요청하기: 의미있는 단위로 요청하기
 - pr을 요청할 때 `feature`, `review` 라벨 추가하기
-- Rebase and Merge
+- ~Rebase and Merge~ -> merge commit
 - 관련있는 리뷰어 1명 이상 설정하기 : approval 최소 1개 설정 완료
     - 리뷰어에게 슬랙 등으로 리뷰 요청을 했다고 남기기
     - 마지막 리뷰어가 `review` 라벨을 삭제하고 `approval` 라벨을 추가하기
