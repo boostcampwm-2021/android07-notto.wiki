@@ -106,6 +106,7 @@ viewModelScope.launch {
 > AlarmManager, Broadcast Receiver, WorkManager
 
 ### 하루 마무리 알림
+<img src="https://i.imgur.com/NUeraSn.png" width=200>
 - SharedPreference, AlarmManager, Broadcast Receiver 사용
 - 하루 마무리 알림을 받을지 여부를 SharedPreference에 저장
 - 하루 마무리 알림이 on인 경우 `setAlarm`을 호출해주면 AlarmManager를 통해 하루에 한번, 23시 50분에 푸시 알림
