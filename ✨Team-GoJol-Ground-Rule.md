@@ -30,6 +30,7 @@
     - ~각자 맡은 기능은 demo 브랜치로 PR 보내기~
     - develop 브랜치를 생성하여 PR을 보내고, develop 브랜치에서 demo 브랜치로 PR을 올려 CI 체크
     - feature -> develop PR에서 코드 리뷰하기
+    - develop -> demo PR이 머지가 되지 않은 경우, feature -> develop PR을 머지하지 않기 => 슬랙에 바로 알리자!
 
 #### Fork repository
 - 기능: `feature`
