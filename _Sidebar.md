@@ -37,5 +37,6 @@
     <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/211101-%ED%9A%8C%EC%9D%98%EB%A1%9D">211101 회의</a></li>
     <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/211108-%ED%9A%8C%EC%9D%98%EB%A1%9D">211108 회의</a></li>
     <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/211115-%ED%9A%8C%EC%9D%98%EB%A1%9D">211115 회의</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/android07-notto/wiki/211122-%ED%9A%8C%EC%9D%98">211122 회의</a></li>
   </ul>
 </h3>
