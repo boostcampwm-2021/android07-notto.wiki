@@ -29,6 +29,7 @@
     - 각 주차별 demo 브랜치 생성 (ex. demo_w1)
     - ~각자 맡은 기능은 demo 브랜치로 PR 보내기~
     - develop 브랜치를 생성하여 PR을 보내고, develop 브랜치에서 demo 브랜치로 PR을 올려 CI 체크
+    - feature -> develop PR에서 코드 리뷰하기
 
 #### Fork repository
 - 기능: `feature`
