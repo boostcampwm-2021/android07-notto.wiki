@@ -2,7 +2,7 @@
 
 # 🖥4주차 발표 영상
 
-[시연영상]()
+[시연영상](https://user-images.githubusercontent.com/64943924/143211728-2fc48e58-4abb-4387-a2ea-fc601bf12c26.mp4)
 
 # ⭐이번주 TMI
 다행히 500 커밋을 넘지 않았습니다!
