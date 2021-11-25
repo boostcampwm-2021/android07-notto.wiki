@@ -28,6 +28,10 @@
 
 <details>
 <summary>day4</summary>
+└ 문서작업 마무리
+└ 버그 해결 및 디자인 수정
+└ 사용자 편의성 기능 추가
+└ 데모 준비
 </details>
 
 # 📚팀 회고
