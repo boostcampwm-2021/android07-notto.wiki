@@ -2,7 +2,7 @@
 
 # 🖥5주차 발표 영상
 
-[시연영상]()
+[시연영상](https://user-images.githubusercontent.com/55148494/143465912-35171a6f-6ea8-4b9d-9cf0-6b5bcbf302fa.mp4)
 
 
 # 🔥 기능 구현
