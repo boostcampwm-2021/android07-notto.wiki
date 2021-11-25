@@ -35,7 +35,7 @@
     - DailyTodo의 isActive 속성을 false 처리
 - 선택된 날짜와 향후 Todo 모두를 삭제하는 경우 
     - DailyTodo의 isActive 속성을 모두 false 처리
-    - Todo의 isFinished를 false, finishDate를 선택된 날짜의 전날로 설정
+    - Todo의 isFinished를 true, finishDate를 선택된 날짜의 전날로 설정
 
 
 # 🛠 트러블 슈팅
