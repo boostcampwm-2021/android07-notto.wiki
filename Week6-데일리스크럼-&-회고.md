@@ -9,10 +9,10 @@
 <details>
 <summary>day2</summary>
 - 진행 상황 보고<br>
-└ 캘린더 문제 수정
-└ 옵션화면에 contributor 추가
-└ 인기화면 네트워크 수정 및 pull to refresh 추가
-└ 투두 알림시간 버그 수정
+└ 캘린더 문제 수정<br>
+└ 옵션화면에 contributor 추가<br>
+└ 인기화면 네트워크 수정 및 pull to refresh 추가<br>
+└ 투두 알림시간 버그 수정<br>
 </details>
 
 <details>
