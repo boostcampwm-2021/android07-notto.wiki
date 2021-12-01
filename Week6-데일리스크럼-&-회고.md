@@ -17,6 +17,7 @@
 
 <details>
 <summary>day3</summary>
+
 - 진행상황 보고<br>
 └ 인기 키워드 캐싱 구현<br>
 └ PPT, 대본 수정<br>
