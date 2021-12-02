@@ -35,7 +35,11 @@
 
 <details>
 <summary>day4</summary>
-└ 
+
+- 오늘의 할일<br>
+└ 코드 리팩토링<br>
+└ PPT, 대본 수정<br>
+
 </details>
 
 # 📚팀 회고
